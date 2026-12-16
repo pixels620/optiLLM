@@ -23,7 +23,6 @@
 ### Current Status
 - Day 1 starter project setup completed.
 - Frontend and backend are running successfully.
-- Six-day assignment is not yet completed.
 
 ### Next Steps
 - Review the project requirements.
